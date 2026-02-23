@@ -1,0 +1,7 @@
+version: "3"
+services:
+  challenge_pwn01:
+    build: .
+    image: challenge_2026_puppeteer_pwn_guess
+    ports:
+      - "10000:10000"
